@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_GET_UserList_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50f90037-ddb9-4620-8bc4-6dbb56b5c3d3</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>59334d1e-4dbc-48de-ac58-a7207566ccab</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/DDT_ListUser</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>59334d1e-4dbc-48de-ac58-a7207566ccab</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>email</value>
+      <variableId>78d2d5b3-0501-4786-8b1d-068a20e9aa68</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>59334d1e-4dbc-48de-ac58-a7207566ccab</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>first_name</value>
+      <variableId>6d0e1092-4e7a-4f54-bdcd-1b6405f33fc0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>59334d1e-4dbc-48de-ac58-a7207566ccab</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>last_name</value>
+      <variableId>b6d57750-2018-47c2-80fe-8583a15a59a7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>78d2d5b3-0501-4786-8b1d-068a20e9aa68</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>6d0e1092-4e7a-4f54-bdcd-1b6405f33fc0</id>
+      <masked>false</masked>
+      <name>first_name</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>b6d57750-2018-47c2-80fe-8583a15a59a7</id>
+      <masked>false</masked>
+      <name>last_name</name>
+   </variable>
+</TestCaseEntity>

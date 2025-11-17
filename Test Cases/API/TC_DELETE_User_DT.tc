@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DELETE_User_DT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>90a8390f-e989-4de3-adb5-271274b08c7f</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>55a4af92-b0d6-4424-8c05-807276368354</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/DD_DeleteUser</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>55a4af92-b0d6-4424-8c05-807276368354</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>name</value>
+      <variableId>9c1cf940-517a-469f-b28d-459d0acb1994</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>55a4af92-b0d6-4424-8c05-807276368354</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value> job</value>
+      <variableId>92c51def-c5c5-4e3f-91a6-e2614851287c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>9c1cf940-517a-469f-b28d-459d0acb1994</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>92c51def-c5c5-4e3f-91a6-e2614851287c</id>
+      <masked>false</masked>
+      <name>job</name>
+   </variable>
+</TestCaseEntity>

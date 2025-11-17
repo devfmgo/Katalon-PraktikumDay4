@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_POST_CreateUser_DDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9363fe76-a316-4d0c-adc5-0632b80ca32b</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>d55d8b37-5d7c-428b-a942-95acf079e1a7</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/DDT_UserData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>d55d8b37-5d7c-428b-a942-95acf079e1a7</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>name</value>
+      <variableId>f8548a13-ee98-432a-aea1-8f25d4a36734</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>d55d8b37-5d7c-428b-a942-95acf079e1a7</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value> job</value>
+      <variableId>28f1c0ea-0832-4431-9b92-35a8def3d5b3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Jhon Doe'</defaultValue>
+      <description></description>
+      <id>f8548a13-ee98-432a-aea1-8f25d4a36734</id>
+      <masked>false</masked>
+      <name>name</name>
+   </variable>
+   <variable>
+      <defaultValue>'QA Automation'</defaultValue>
+      <description></description>
+      <id>28f1c0ea-0832-4431-9b92-35a8def3d5b3</id>
+      <masked>false</masked>
+      <name>job</name>
+   </variable>
+</TestCaseEntity>
